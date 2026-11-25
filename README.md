@@ -136,3 +136,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: perf(engine): optimize history breadcrumb array appending -->
 <!-- commit-log: fix(reader): preserve scroll position on choice selection -->
 <!-- commit-log: style(sheet): refine health and sanity progress bar gradient color stops -->
+<!-- commit-log: feat(validator): add reachable node count metric in validation report -->
