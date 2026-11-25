@@ -152,3 +152,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: test(validator): verify reachability algorithm handles multiple convergence points -->
 <!-- commit-log: fix(reader): ensure locked choice explanation renders in high-contrast red -->
 <!-- commit-log: perf(saves): compact JSON serialization payload for local storage efficiency -->
+<!-- commit-log: feat(ui): add tooltips to inventory items with item descriptions -->
