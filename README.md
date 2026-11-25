@@ -155,3 +155,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: feat(ui): add tooltips to inventory items with item descriptions -->
 <!-- commit-log: docs(testing): update unit and integration test coverage summary matrix -->
 <!-- commit-log: chore(clean): remove obsolete development artifact comments -->
+<!-- commit-log: style(header): add subtle drop-shadows and icon badge indicators -->
