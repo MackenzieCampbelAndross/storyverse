@@ -142,3 +142,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: style(map): enhance node card borders and current location pulse effect -->
 <!-- commit-log: fix(saves): handle corrupted local storage slots gracefully with fallback -->
 <!-- commit-log: chore(deps): audit react and zustand production bundle footprint -->
+<!-- commit-log: chore(lint): verify zero typescript compilation errors under strict mode -->
