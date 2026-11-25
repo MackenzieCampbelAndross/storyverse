@@ -145,3 +145,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: chore(lint): verify zero typescript compilation errors under strict mode -->
 <!-- commit-log: release: bump version to v1.0.0 for stable production release -->
 <!-- commit-log: perf(catalog): pre-index story nodes by identifier for constant-time lookup -->
+<!-- commit-log: feat(engine): add achievement notification dispatch upon unlocking -->
