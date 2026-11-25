@@ -137,3 +137,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: fix(reader): preserve scroll position on choice selection -->
 <!-- commit-log: style(sheet): refine health and sanity progress bar gradient color stops -->
 <!-- commit-log: feat(validator): add reachable node count metric in validation report -->
+<!-- commit-log: test(engine): verify restart creates pristine session with initial inventory -->
