@@ -138,3 +138,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: style(sheet): refine health and sanity progress bar gradient color stops -->
 <!-- commit-log: feat(validator): add reachable node count metric in validation report -->
 <!-- commit-log: test(engine): verify restart creates pristine session with initial inventory -->
+<!-- commit-log: refactor(types): ensure strict typing across ending types and genre enums -->
