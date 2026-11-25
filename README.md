@@ -139,3 +139,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: feat(validator): add reachable node count metric in validation report -->
 <!-- commit-log: test(engine): verify restart creates pristine session with initial inventory -->
 <!-- commit-log: refactor(types): ensure strict typing across ending types and genre enums -->
+<!-- commit-log: style(map): enhance node card borders and current location pulse effect -->
