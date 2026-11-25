@@ -143,3 +143,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: fix(saves): handle corrupted local storage slots gracefully with fallback -->
 <!-- commit-log: chore(deps): audit react and zustand production bundle footprint -->
 <!-- commit-log: chore(lint): verify zero typescript compilation errors under strict mode -->
+<!-- commit-log: release: bump version to v1.0.0 for stable production release -->
