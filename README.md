@@ -154,3 +154,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: perf(saves): compact JSON serialization payload for local storage efficiency -->
 <!-- commit-log: feat(ui): add tooltips to inventory items with item descriptions -->
 <!-- commit-log: docs(testing): update unit and integration test coverage summary matrix -->
+<!-- commit-log: chore(clean): remove obsolete development artifact comments -->
