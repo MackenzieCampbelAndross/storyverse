@@ -150,3 +150,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: style(authoring): polish scene node selector list and active state styling -->
 <!-- commit-log: docs(architecture): document narrative state machine and condition engine -->
 <!-- commit-log: test(validator): verify reachability algorithm handles multiple convergence points -->
+<!-- commit-log: fix(reader): ensure locked choice explanation renders in high-contrast red -->
