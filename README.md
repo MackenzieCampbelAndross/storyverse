@@ -141,3 +141,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: refactor(types): ensure strict typing across ending types and genre enums -->
 <!-- commit-log: style(map): enhance node card borders and current location pulse effect -->
 <!-- commit-log: fix(saves): handle corrupted local storage slots gracefully with fallback -->
+<!-- commit-log: chore(deps): audit react and zustand production bundle footprint -->
