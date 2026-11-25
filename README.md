@@ -148,3 +148,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: feat(engine): add achievement notification dispatch upon unlocking -->
 <!-- commit-log: test(conditions): verify forbidden item condition prevents choice execution -->
 <!-- commit-log: style(authoring): polish scene node selector list and active state styling -->
+<!-- commit-log: docs(architecture): document narrative state machine and condition engine -->
